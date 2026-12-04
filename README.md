@@ -1,9 +1,9 @@
-# Voice Stories privacy policy
+# Lifeholder privacy policy
 
-The public privacy policy page for the Voice Stories app by Accessible Ethical Apps LLC.
+The public privacy policy page for the Lifeholder app by Accessible Ethical Apps LLC.
 
 GitHub Pages serves `index.html` from the `main` branch at
-https://aeapps.github.io/voice-stories-privacy/
+https://aeapps.github.io/lifeholder-privacy/
 
-Voice Stories is a working name. When the app's final name is chosen, change the name on the page
-and give it a new effective date.
+The app's source keeps the same words in `docs/store/privacy.md`. A change goes into both, with a
+new effective date.
